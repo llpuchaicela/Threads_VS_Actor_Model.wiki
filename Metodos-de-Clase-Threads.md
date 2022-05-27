@@ -18,3 +18,6 @@ Métodos y descripciones más importantes de la clase Thread
 | start  | Inicia la ejecución de un hilo, es decir, se llama al método run del destino  |
 | toString | Muestra los datos de un hilo   |
 | yield | Permite que el procesador ejecute otros hilos en lugar del hilo afectado  |
+| wait| Bloquea un objeto hasta que el hilo que ha tomado posesión de el reciba la ejecución del método notify, por parte de un hilo con permiso para su desbloqueo  |
+| notifyAll| notifica a todos los hilos del grupo la orden de desbloqueo  |
+
