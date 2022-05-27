@@ -1,4 +1,4 @@
-Los metodos estaticos que deben llamarse de manera directa en la calses Thread
+Métodos y descripciones más importantes de la clase Thread
 
 | Método| Descripción |
 | ------------- | ------------- |
@@ -18,4 +18,3 @@ Los metodos estaticos que deben llamarse de manera directa en la calses Thread
 | start  | Inicia la ejecución de un hilo, es decir, se llama al método run del destino  |
 | toString | Muestra los datos de un hilo   |
 | yield | Permite que el procesador ejecute otros hilos en lugar del hilo afectado  |
-
