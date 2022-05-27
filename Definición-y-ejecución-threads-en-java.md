@@ -1,10 +1,8 @@
-
-
 #### Existen 3 formas de crear un thread de las comunes:
 
-*  Haciendo una clase que haga la tarea deseada, que implemente la interfaz Runnable 
-*  Hacer una clase que haga la tarea deseada que herede la clase Thread
-*  Pasarle un Runnable al constructor de Thread creando una clase anonima
+- [x]  Haciendo una clase que haga la tarea deseada, que implemente la interfaz Runnable 
+- [x]  Hacer una clase que haga la tarea deseada que herede la clase Thread
+- [x]  Pasarle un Runnable al constructor de Thread creando una clase anonima
 
 ![Esta es una imagen](https://premaseem.files.wordpress.com/2014/09/thread.png)
 
