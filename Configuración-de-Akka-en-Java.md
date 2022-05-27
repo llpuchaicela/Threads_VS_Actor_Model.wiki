@@ -2,11 +2,29 @@ Para aprovechar :+1: los actores de Akka, :shipit: se debe agregar la siguiente 
 
 
 ```
-1 <dependency> 
-2    <groupId>com.typesafe.akka</groupId>
-3    <artifactId>akka-actor_2.12</artifactId>
-4    <version>2.5.11</version>
-5 </dependency>`
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="[http://maven.apache.org/POM/4.0.0](https://l.facebook.com/l.php?u=http%3A%2F%2Fmaven.apache.org%2FPOM%2F4.0.0%3Ffbclid%3DIwAR2GlWF22lS2hVzMCwFiv0nCytUH3Ryu930ugwfOBX91UDdbM47f5Pv4vkI&h=AT1gtDJ9IfBL6sgJhJ-YWKGE4uNVGbwU-Ms6chXol3hE1hkINaZgC1iXtUrqShrruf3AsqzdGwRyglMwsOikbhWJ38kuu9ZacSEZy_SsS0snCRm8QITByRwDiG1DPL5PPfYvPA)"
+         xmlns:xsi="[http://www.w3.org/2001/XMLSchema-instance](https://l.facebook.com/l.php?u=http%3A%2F%2Fwww.w3.org%2F2001%2FXMLSchema-instance%3Ffbclid%3DIwAR1X6Q6Uy80eb1RfNhiVmzSvWtVbaE5J2d7R-lBz9Vd-FBnck_FTKB8AMtM&h=AT1gtDJ9IfBL6sgJhJ-YWKGE4uNVGbwU-Ms6chXol3hE1hkINaZgC1iXtUrqShrruf3AsqzdGwRyglMwsOikbhWJ38kuu9ZacSEZy_SsS0snCRm8QITByRwDiG1DPL5PPfYvPA)"
+         xsi:schemaLocation="[http://maven.apache.org/POM/4.0.0](https://l.facebook.com/l.php?u=http%3A%2F%2Fmaven.apache.org%2FPOM%2F4.0.0%3Ffbclid%3DIwAR2WuNihe6n1V6VRZj1L229-QY91NBF2P7j5LKD2M3XgjeBwxT4uL_eJQHc&h=AT1gtDJ9IfBL6sgJhJ-YWKGE4uNVGbwU-Ms6chXol3hE1hkINaZgC1iXtUrqShrruf3AsqzdGwRyglMwsOikbhWJ38kuu9ZacSEZy_SsS0snCRm8QITByRwDiG1DPL5PPfYvPA) [http://maven.apache.org/xsd/maven-4.0.0.xsd](https://l.facebook.com/l.php?u=http%3A%2F%2Fmaven.apache.org%2Fxsd%2Fmaven-4.0.0.xsd%3Ffbclid%3DIwAR30ved05Y0oCwan0XvV0T3cQv45YrcoM0s9SuQv95_8vpwTjD6Nj-uD5e8&h=AT1gtDJ9IfBL6sgJhJ-YWKGE4uNVGbwU-Ms6chXol3hE1hkINaZgC1iXtUrqShrruf3AsqzdGwRyglMwsOikbhWJ38kuu9ZacSEZy_SsS0snCRm8QITByRwDiG1DPL5PPfYvPA)">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.example</groupId>
+    <artifactId>ProyectoFinal</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+    </properties>
+    <dependencies>
+        <dependency>
+            <groupId>com.typesafe.akka</groupId>
+            <artifactId>akka-actor_2.12</artifactId>
+            <version>2.5.11</version>
+        </dependency>
+
+    </dependencies>
+</project>
 
 ```
 
