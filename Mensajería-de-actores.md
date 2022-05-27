@@ -33,5 +33,19 @@ Podemos usar este método para terminar con cualquier actor secundario o con el 
 
 Es importante tener en cuenta que la detención se realiza de forma asíncrona y que el procesamiento del mensaje actual finalizará antes de que finalice el actor. No se aceptarán más mensajes entrantes en el buzón del actor.
 
+``Es importante tomar en cuenta las siguientes características al momento de implementar el código``
+
 - [ ] Al detener a un actor principal, también enviaremos una señal de muerte a todos los actores secundarios que generó.
 - [ ] Cuando ya no necesitemos el sistema actor, podemos terminarlo para liberar todos los recursos y evitar pérdidas de memoria.
+- [ ] Esto detendrá a los actores guardianes del sistema, por lo tanto, a todos los actores definidos en este sistema Akka.
+- [ ] También podríamos enviar un mensaje de PoisonPill a cualquier actor que queramos matar:
+```
+1 myActorRef.tell(PoisonPill.getInstance(), ActorRef.noSender());
+```
+- [ ] El actor recibirá el mensaje de PoisonPill como cualquier otro mensaje y lo pondrá en la cola. El actor procesará todos los mensajes hasta llegar al de PoisonPill. Solo entonces el actor comenzará el proceso de terminación.
+- [ ] Otro mensaje especial utilizado para matar a un actor es el mensaje Kill. A diferencia de PoisonPill, el actor lanzará una ActorKilledException al procesar este mensaje:
+```
+1 myActorRef.tell(Kill.getInstance(), ActorRef.noSender());
+```
+
+
