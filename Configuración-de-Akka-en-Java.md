@@ -10,7 +10,7 @@ Para aprovechar :+1: los actores de Akka, :shipit: se debe agregar la siguiente 
 
 ```
 
-#### Para la creación de un actor se definirá de la siguiente manera  con un ActorSystem con la configuración predeterminada y un nombre personalizado:
+Para la creación de un actor se definirá de la siguiente manera  con un ActorSystem con la configuración predeterminada y un nombre personalizado:
 
 `1 ActorSystem system = ActorSystem.create("test-system");`
 
@@ -28,7 +28,7 @@ Cualquier actor de Akka extenderá la clase abstracta AbstractActor e implementa
 ```
 Este es el actor más basico que podemos crear. Puede recibir mensajes de otros actores y los descartará porque no hay patrones de mensajes coincidentes definidos en ReceiverBuilder. Hablaremos sobre la coincidencia de patrones de mensajes mas adelante en este articulo.
 
-#### **Una vez creado el primer actor, se debe incluir en ActorSystem:**
+**Una vez creado el primer actor, se debe incluir en ActorSystem:**
 
 ```
 1  ActorRef resu = actorPadre.actorOf(ActorMulti.props), "ActorHijo" +i +j );
