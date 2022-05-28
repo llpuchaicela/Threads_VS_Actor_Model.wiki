@@ -1,6 +1,5 @@
 Para aprovechar :+1: los actores de Akka, :shipit: se debe agregar la siguiente dependencia de Maven Central: 
 
-
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="[http://maven.apache.org/POM/4.0.0](https://l.facebook.com/l.php?u=http%3A%2F%2Fmaven.apache.org%2FPOM%2F4.0.0%3Ffbclid%3DIwAR2GlWF22lS2hVzMCwFiv0nCytUH3Ryu930ugwfOBX91UDdbM47f5Pv4vkI&h=AT1gtDJ9IfBL6sgJhJ-YWKGE4uNVGbwU-Ms6chXol3hE1hkINaZgC1iXtUrqShrruf3AsqzdGwRyglMwsOikbhWJ38kuu9ZacSEZy_SsS0snCRm8QITByRwDiG1DPL5PPfYvPA)"
