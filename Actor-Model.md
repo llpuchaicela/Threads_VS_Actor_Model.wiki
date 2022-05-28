@@ -2,7 +2,7 @@ El actor model proporciona un mayor nivel de abstraccion para escribir sistemas 
 # Actor Model en Java 
 Los actores en Java se crean ampliando la clase "UntypedActor" e implementando el método "onReceive". Este método toma el mensaje como parámetro.
 
-#### Creando Actores
+# Creando Actores
 Para la creación de actores se realiza con la integración de un Framework con **Akka**.
 
 # AKKA
