@@ -1,5 +1,4 @@
-
-## Herramientas de trabajo utilizadas en el proceso del proyecto
+Herramientas de trabajo utilizadas en el proceso del proyecto
 # Intellij
 
 ![esta es una imagen](https://sfpprogramacion2.files.wordpress.com/2020/08/intrelli.png?w=351)
